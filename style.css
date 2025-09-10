@@ -1,0 +1,106 @@
+body{
+    padding-left: 80px;
+    padding-right: 80px;
+    background-color: aqua;
+}
+header {    
+    height: 200px;
+    background-color: rgb(59, 59, 59);
+    display: flex;
+    justify-content: center;
+    align-items: center;    
+}
+nav {
+
+    height: 100px;
+    background-color: rgb(199, 196, 196);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+h2{
+    display: flex;
+    justify-content: center;
+}
+section{
+    height:1000px;
+    background-color: rgb(59, 59, 59);
+    
+}
+
+
+#aboutUs{
+    height: 50%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: rgb(199, 196, 196);
+}
+
+#logotipo,#texto{
+    width: 40%;
+    background-color: rgb(59, 59, 59);
+    height: 80%;
+    display: flex;  
+    align-items: center; /*eje y*/
+    justify-content: center;/*eje x*/
+}
+#proyectos{
+    height: 50%;
+    overflow-y: auto;
+    padding: 10px;
+}
+
+.proy{
+    width: 100%;
+    margin: 3em auto;
+    display: flex;
+    gap: 1em;
+
+}
+.proy::-webkit-scrollbar{
+    display: none;
+}
+.proy::scroll-button(right){
+    content: '->';
+    border: none;
+    background-color: purple;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 3rem;
+    color: white;
+    height: 80px;
+    width: 80px;
+    border-radius: 50%;
+    padding-bottom: .1em;
+    cursor: pointer;
+}
+
+
+.carta{
+    flex: 0 0 20em;
+    height: 12em;
+    background-color: rgb(199, 196, 196);
+    padding: 1em;
+    border-radius: .5em;
+    text-align: center;
+    align-content: center;
+}
+footer{
+    height: 200px;
+    background-color: rgb(199, 196, 196);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#fot{ 
+    height: 70%;
+    width: 25%;
+    background-color: rgb(59, 59, 59);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
