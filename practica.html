@@ -67,6 +67,10 @@
                 <div class="carta">CARTA11</div>
                 <div class="carta">CARTA12</div>            
             </div>
+            <div id="but">
+                <button id="scrollLeft">←</button>
+                <button id="scrollRight">→</button>
+            </div>
         </div>
     </section>
     <footer>
@@ -75,10 +79,23 @@
         <div id="fot">REDES</div>
     </footer>
 
-
-
-
-
-
 </body>
 </html>
+<script>
+    const scrollBtn = document.getElementById('scrollRight');
+    const scrollContainer = document.querySelector('.proy');
+
+    scrollBtn.addEventListener('click', () => {
+        scrollContainer.scrollBy({
+            left: 300, // cantidad de píxeles a desplazar
+            behavior: 'smooth'
+        });
+    });
+    document.getElementById('scrollLeft').addEventListener('click', () => {
+        scrollContainer.scrollBy({
+            left: -300,
+            behavior: 'smooth'
+        });
+    });
+</script>
+
