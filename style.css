@@ -68,7 +68,6 @@ section{
     font-size: 1.2rem; 
 }
 #proyectos{
-    background-color: aqua;
     padding: 10px;
     display: flex;
     flex-direction: column;
@@ -87,7 +86,6 @@ section{
     display: none;
 }
 #but{
-    background-color: antiquewhite;
     width: 100%;
     display: flex;
     justify-content: space-around;
@@ -95,7 +93,7 @@ section{
 
 #scrollRight{
     border: none;
-    background-color: purple;
+    background-color: rgb(87, 87, 87);
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
     font-size: 3rem;
     color: white;
@@ -107,7 +105,7 @@ section{
 }
 #scrollLeft{
     border: none;
-    background-color: purple;
+    background-color: rgb(96, 96, 96);
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
     font-size: 3rem;
     color: white;
@@ -136,7 +134,7 @@ section{
             }
     }
 footer{
-    height: 100px;
+    height: 150px;
     background-color: rgb(199, 196, 196);
     display: flex;
     justify-content: space-around;
@@ -144,6 +142,7 @@ footer{
 }
 
 #fot{ 
+    height: 80%;
     min-height: 80px;
     min-width: 28%;
     background-color: rgb(59, 59, 59);
