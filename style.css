@@ -53,11 +53,12 @@ section{
 }
 
 .proy{
+    width: 100%;
     margin: 3em auto;
     display: flex;
     gap: 1em;
     overflow-x: auto;
-    min-width: max-content;
+
 }
 .proy::-webkit-scrollbar{
     display: none;
