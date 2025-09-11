@@ -1,3 +1,5 @@
+
+
 body{
     background-color: aqua;
     width: 100%;
@@ -6,12 +8,14 @@ body{
     height: 100%;
 }
 header {    
-    height: 200px;
+    height: 120px;
     background-color: rgb(59, 59, 59);
     display: flex;
     justify-content: center;
-    align-items: center;    
+    align-items: center;  
+    margin: 0 auto;  
 }
+
 nav {
 
     height: 100px;
@@ -20,26 +24,31 @@ nav {
     justify-content: space-around;
     align-items: center;
 }
-#pri{
-    width:18%;
+.pri{
+    flex: 1; 
     height: 80%;
     display: flex;
     align-items: center;
     justify-content: center;
+    border-right: 5px solid;
+    font-size: 3vw; 
+    overflow: hidden; 
+    white-space: nowrap; 
+    text-overflow: ellipsis; 
 }
 h2{
     display: flex;
     justify-content: center;
 }
 section{
-    height:1000px;
     background-color: rgb(59, 59, 59);
     
 }
 
 
 #aboutUs{
-    height: 50%;
+    min-height: 250px;
+    padding: 20px;
     display: flex;
     justify-content: space-around;
     align-items: center;
@@ -49,16 +58,21 @@ section{
 #logotipo,#texto{
     width: 40%;
     background-color: rgb(59, 59, 59);
-    height: 80%;
-    display: flex;  
-    align-items: center; /*eje y*/
-    justify-content: center;/*eje x*/
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 200px; 
+    padding: 20px;
+    color: white; 
+    text-align: center;
+    font-size: 1.2rem; 
 }
 #proyectos{
-    height: 50%;
+    background-color: aqua;
     padding: 10px;
     display: flex;
     flex-direction: column;
+    align-items: center; 
 }
 
 .proy{
@@ -73,6 +87,7 @@ section{
     display: none;
 }
 #but{
+    background-color: antiquewhite;
     width: 100%;
     display: flex;
     justify-content: space-around;
@@ -114,8 +129,14 @@ section{
     align-content: center;
     flex-shrink: 0;
 }
+@media (max-width: 600px) {
+    .carta {
+        flex: 0 0 14em;
+        height: 8em;
+            }
+    }
 footer{
-    height: 200px;
+    height: 100px;
     background-color: rgb(199, 196, 196);
     display: flex;
     justify-content: space-around;
@@ -123,8 +144,8 @@ footer{
 }
 
 #fot{ 
-    height: 70%;
-    width: 25%;
+    min-height: 80px;
+    min-width: 28%;
     background-color: rgb(59, 59, 59);
     display: flex;
     align-items: center;
